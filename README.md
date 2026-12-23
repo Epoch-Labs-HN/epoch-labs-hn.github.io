@@ -9,3 +9,5 @@ Sitio público de Epoch Labs HN en GitHub Pages.
 Las páginas de Puestito se editan en el repositorio privado del proyecto (`web/puestito/`) y se copian aquí.
 
 Las de Playground se editan en su repositorio privado (`docs/tienda/web/`) y se copian aquí. Cada proyecto toca solo su carpeta y su línea en la portada.
+
+- `/mochila-jam/`: página de Mochila Jam, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`store/legal/`) y se copia aquí.
