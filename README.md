@@ -11,3 +11,5 @@ Las páginas de Puestito se editan en el repositorio privado del proyecto (`web/
 Las de Playground se editan en su repositorio privado (`docs/tienda/web/`) y se copian aquí. Cada proyecto toca solo su carpeta y su línea en la portada.
 
 - `/mochila-jam/`: página de Mochila Jam, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`store/legal/`) y se copia aquí.
+
+- `/wars-of-nations/`: página de Wars of Nations, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`docs/web/wars-of-nations/`) y se copia aquí.
