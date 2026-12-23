@@ -13,3 +13,4 @@ Las de Playground se editan en su repositorio privado (`docs/tienda/web/`) y se 
 - `/mochila-jam/`: página de Mochila Jam, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`store/legal/`) y se copia aquí.
 
 - `/wars-of-nations/`: página de Wars of Nations, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`docs/web/wars-of-nations/`) y se copia aquí.
+- `/contraluz/`: página de Contraluz: Fleet Tactics, con su política de privacidad en español (`privacidad/`) e inglés (`privacy/`). Se edita en el repositorio privado del juego (`docs/tienda/privacidad.md`) y se copia aquí.
